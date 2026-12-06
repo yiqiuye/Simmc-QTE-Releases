@@ -1,12 +1,11 @@
 {
   "edition": "auto",
-  "version": "2.10.31",
-  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Simmc-QTE-2.10.31.jar",
-  "sha256": "210bdfacbce6da8c86ec94f6ff6b05e508e5ec31abe5d3fc9810b7a074173863",
-  "changelog": "新增“只记录 QTE 类型”开关，默认关闭；“显示内容”新增“QTE耗时与结果”，默认关闭",
+  "version": "2.10.32",
+  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Simmc-QTE-2.10.32.jar",
+  "sha256": "9e5493dfef7dba35225e3aa0e0efb62abbdac71d52a6612cc07cd88afb1f77c3",
+  "changelog": "新增检测附近玩家小窗口，具体其他设置请看mod设置",
   "changes": [
-    "新增“只记录 QTE 类型”开关，默认关闭",
-    "“显示内容”新增“QTE耗时与结果”，默认关闭"
+    "新增检测附近玩家小窗口，具体其他设置请看mod设置"
   ],
   "releases": [
     {
@@ -106,6 +105,12 @@
       "changes": [
         "新增“只记录 QTE 类型”开关，默认关闭",
         "“显示内容”新增“QTE耗时与结果”，默认关闭"
+      ]
+    },
+    {
+      "version": "2.10.32",
+      "changes": [
+        "新增检测附近玩家小窗口，具体其他设置请看mod设置"
       ]
     }
   ]
