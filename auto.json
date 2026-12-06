@@ -1,11 +1,11 @@
 {
   "edition": "auto",
-  "version": "2.10.32",
-  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Simmc-QTE-2.10.32.jar",
-  "sha256": "9e5493dfef7dba35225e3aa0e0efb62abbdac71d52a6612cc07cd88afb1f77c3",
-  "changelog": "新增检测附近玩家小窗口，具体其他设置请看mod设置",
+  "version": "2.10.33",
+  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Simmc-QTE-2.10.33.jar",
+  "sha256": "99fc36a57e4b96f34684123834eab96a9fa1651f877a2f51831636061b6ce48c",
+  "changelog": "设置页删除“记录窗口设置…”入口，新增“显示窗口”切换，可直接选择大窗口、小窗口或两个窗口",
   "changes": [
-    "新增检测附近玩家小窗口，具体其他设置请看mod设置"
+    "设置页删除“记录窗口设置…”入口，新增“显示窗口”切换，可直接选择大窗口、小窗口或两个窗口"
   ],
   "releases": [
     {
@@ -111,6 +111,12 @@
       "version": "2.10.32",
       "changes": [
         "新增检测附近玩家小窗口，具体其他设置请看mod设置"
+      ]
+    },
+    {
+      "version": "2.10.33",
+      "changes": [
+        "设置页删除“记录窗口设置…”入口，新增“显示窗口”切换，可直接选择大窗口、小窗口或两个窗口"
       ]
     }
   ]
