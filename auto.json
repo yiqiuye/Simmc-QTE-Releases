@@ -1,12 +1,11 @@
 {
   "edition": "auto",
-  "version": "2.10.34",
-  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Simmc-QTE-2.10.34.jar",
-  "sha256": "53a60502c3bc8b22da17b8f5d56995dd2d6434d7f35f574debac90e59b47f7e1",
-  "changelog": "日志开关新增“全部关闭”，可在全部开启、大窗口、小窗口和全部关闭之间切换；窗口按钮新增四态切换，并自动同步设置页选择的窗口显示模式",
+  "version": "2.10.35",
+  "download_url": "https://simmc-qte-updates-1483023376-1483023376.cos.ap-guangzhou.myqcloud.com/updates/Simmc-QTE-2.10.35.jar",
+  "sha256": "76402405f3747dad1aefcedf4cd1897c365211eddf7129a57f30eac51df60e67",
+  "changelog": "这次一定一定一定要更新，重要的事说三遍，点更新！点更新！点更新！",
   "changes": [
-    "日志开关新增“全部关闭”，可在全部开启、大窗口、小窗口和全部关闭之间切换",
-    "窗口按钮新增四态切换，并自动同步设置页选择的窗口显示模式"
+    "这次一定一定一定要更新，重要的事说三遍，点更新！点更新！点更新！"
   ],
   "releases": [
     {
@@ -125,6 +124,12 @@
       "changes": [
         "日志开关新增“全部关闭”，可在全部开启、大窗口、小窗口和全部关闭之间切换",
         "窗口按钮新增四态切换，并自动同步设置页选择的窗口显示模式"
+      ]
+    },
+    {
+      "version": "2.10.35",
+      "changes": [
+        "这次一定一定一定要更新，重要的事说三遍，点更新！点更新！点更新！"
       ]
     }
   ]
